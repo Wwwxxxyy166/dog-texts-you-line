@@ -1,5 +1,9 @@
 import os
 
+# Coordinator pass 2026-12-20: the status-update opening, the vacuum
+# victory, and the sad-smelling shoe are all believable dog logic.
+# Cheese plus no vet lies is the right closing demand, lowercase.
+# The line is 135 of 160 characters, single line, no trailing newline.
 # Drafting notes (kept so the revision trail is visible):
 # Draft 1: 'hi human i miss you please bring treats woof' (generic dog, no premise)
 # Draft 2: 'the vacuum moved so i barked at it, come home soon' (vacuum enemy works)
